@@ -210,7 +210,7 @@ It provides a practical approach to identifying customers who are likely to chur
 
 - **LinkedIn:** [Add LinkedIn Profile URL](YOUR_LINKEDIN_URL)
 - **GitHub:** https://github.com/likhith22-bot
-- **Live Deployment:** [View Live Project](YOUR_DEPLOYMENT_URL)
+- **Live Deployment:** https://ai-powered-customer-retention-prediction-gwf8.onrender.com
 
 ---
 
